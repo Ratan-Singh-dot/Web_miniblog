@@ -1,0 +1,95 @@
+{% extends "./base.html" %}
+{% load static %}
+
+
+{% block content %}
+<style>
+  .all{
+    margin-left: 60px ;
+    align-items: center;
+    height:90%;
+    /* text-align: center; */
+}
+    header {
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 5px 10px rgba(251, 251, 251, 0.919);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: rgba(144, 202, 17, 0.919);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 10px auto;
+      margin-left: 10% ;
+      margin-right: 10%;
+      padding: 0 20px;
+    }
+
+    .about-section {
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 10px rgba(251, 251, 251, 0.919);
+    }
+
+    .about-section h2 {
+      font-size: 2em;
+      color: #4b4b4b;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 1.1em;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: white;
+      font-size: 0.9em;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      .about-section h2 {
+        font-size: 1.5em;
+      }
+    }
+</style>
+    {% comment %} <link rel="stylesheet" href="{% static 'css/about.css' %}"> {% endcomment %}
+  <div class="all">
+    <header>
+    <h1>About Our Literature Haven</h1>
+  </header>
+
+  <div class="container">
+    <section class="about-section">
+      <h2>Welcome to the World of Words</h2>
+      <p>
+        At Literature Haven, we believe in the transformative power of words. Whether it's poetry that stirs the soul, novels that inspire, or essays that provoke thought, we aim to bring you the finest expressions of human creativity.
+      </p>
+      <p>
+        Our mission is to celebrate literature from all corners of the world. We offer curated recommendations, author spotlights, deep-dive reviews, and a welcoming community for book lovers of all kinds.
+      </p>
+      <p>
+        Founded by a group of passionate readers, our platform is a tribute to the timeless beauty of written art. Dive in, explore, and let literature shape your world.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Literature Haven. All rights reserved.
+  </footer>
+  </div>
+
+
+{% endblock content %}

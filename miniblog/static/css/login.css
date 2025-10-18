@@ -1,0 +1,64 @@
+.main-login{
+    padding: 0 100px 5px 100px;
+    margin-left: 100px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(251, 251, 251, 0.919);
+
+}
+
+h1{
+    color: rgb(241, 156, 8);
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-weight:900 ;
+    width: 100vh;
+
+}
+
+ .login-group {
+        margin-bottom: 15px;
+        }
+
+      label {
+        display: block;
+        font-size: large;
+        margin-bottom: 6px;
+        color: #f0ecec;
+        font-weight: 800;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: border-color 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+        border-color: #eb1f3e;
+        outline: none;
+        }
+
+ .button {
+        width: 20%;
+        padding: 10px;
+        background-color: #521bdd;
+        border: none;
+        margin-left: 80%;
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+        }
+
+        .button:hover {
+        background-color: #cd1313;
+        }

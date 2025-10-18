@@ -1,0 +1,18 @@
+{% extends "./base.html" %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/addpost.css' %}">
+<h1 class="add-h1"> Dashboard / Add-Posts</h1>
+<div >
+    <form action="" method="post" class="add-div">
+        {% csrf_token %}
+        {{form.as_p}}
+        <div class="button-div">
+        <a href="{% url "dashboard"%}" class="go-a">Go-Back</a>
+        <input type="submit" class="add-input" value="Add">
+        </div>
+        
+    </form>
+</div>
+{% endblock content %}

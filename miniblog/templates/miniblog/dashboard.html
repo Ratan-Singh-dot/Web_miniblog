@@ -1,0 +1,73 @@
+{% extends "./base.html" %}
+{% load static %}
+
+{% block content %}
+<style>
+p.profile-div
+{
+    margin: 22px;
+    font-size: 24px;
+    font-weight: 900;
+    color: rgb(241, 156, 8);
+}
+</style>
+<link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+    <div>
+        <div>
+            <p class="profile-div">
+                Profile : {{fullname}}
+            </p>
+            {% for group in groups%}
+              <p class="profile-div">
+                Group : {{group}}
+              </p>
+            {% endfor %}
+        </div>
+
+            <a href="{% url 'addpost'%}" class="add">ADD POST</a>
+        
+        <h3 class="post">Posts Information's</h3>
+        {% if posts %}
+        <table>
+            <thead>
+                <th class="id">ID</th>
+                <th class="title">Title</th>
+                <th class="description">Descripitions</th>
+                <th class="action">Action</th>
+            </thead>
+            <tbody>
+                {% for post in posts%}
+                <tr class="gap">
+                    <td>
+                        {{post.id}}
+                    </td>
+                    <td>
+                        {{post.title}}
+                    </td>
+                    <td class="sim">
+                        {{post.des}}
+                    </td>
+                    <td>
+                        <a href="{% url 'updatepost' post.id %}" class="edit">EDIT</a>
+                        {% if perms.miniblog.delete_post %}
+                        <form action="{% url 'deletepost' post.id %}" method="post" >
+                            {% csrf_token %}
+                        <input class='del' type="submit" value="DELETE">
+                      </form>
+                      {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        {% else %}
+        <h2>No Record of Posts Informations</h2>
+        {% endif %}
+
+    </div>
+
+    
+
+
+{% endblock content %}

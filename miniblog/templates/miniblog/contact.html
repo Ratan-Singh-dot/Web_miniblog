@@ -1,0 +1,99 @@
+{% extends "./base.html" %}
+{% load static %}
+
+{% block content %}
+
+<style>
+.form-container {
+        width: 100vh;
+        padding: 30px;
+        margin-left: 40%;
+        border-radius: 20px;
+        box-shadow: 0 50px 60px rgba(251, 251, 251, 0.919);
+        }
+ 
+        .form-container h1 {
+        margin-bottom: 10px;
+        color: rgb(241, 156, 8);
+        text-align: center;
+        }
+
+        .form-group {
+        margin-bottom: 15px;
+        }
+
+        label {
+        display: block;
+        font-size: large;
+        margin-bottom: 6px;
+        color: #f0ecec;
+        font-weight: 800;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: border-color 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+        border-color: #eb1f3e;
+        outline: none;
+        }
+
+        textarea {
+        resize: vertical;
+        min-height: 100px;
+        }
+
+        button {
+        width: 20%;
+        padding: 16px;
+        background-color: #521bdd;
+        border: none;
+        margin-left: 80%;
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+        }
+
+        button:hover {
+        background-color: #cd1313;
+        }
+</style>
+
+
+   <div class="form-container">
+    <h1 >Contact Form</h1>
+    <form>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" />
+      </div>
+      <div class="form-group">
+        <label for="message">Your Feedback</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+    
+
+
+{% endblock content %}

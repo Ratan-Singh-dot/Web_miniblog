@@ -1,0 +1,43 @@
+{% extends "./base.html" %}
+{% load static %}
+
+
+
+{% block content %}
+    <link rel="stylesheet" href="{% static 'css/signup.css' %}">
+        <div class='main'>
+            <h1>
+                SignUP page
+            </h1>
+            {% if messages %}
+            {% for message in messages %}
+                        <p>
+                            {{message}}
+                        </p>
+            {% endfor %}
+            {% endif %}
+            <form action="" method='POST' novalidated>
+                {% csrf_token %}
+                {% for fm in form %}
+                
+                <div class="group">
+                    {{fm.label_tag}} {{fm}} {{fm.errors|striptags}}
+                </div>
+            
+                {% endfor %}
+                <input type="submit" class="button" value="SignUp">
+
+                {% if form.non_field_errors %}
+                    {% for erorr in form.non_field_errors %}
+                            <p>
+                                {{erorr}}
+                            </p>
+                    {% endfor %}
+                {% endif %}
+
+            </form>
+        </div>
+    
+
+
+{% endblock content %}
